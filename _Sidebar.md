@@ -2,11 +2,11 @@
 # 중간 고사 범위
 - 1주 차 : JDK 다운로드 및 OT
 - 2주 차 : 이클립스 기본 사용법, 출력과 변수 선언
-- [3주 차](https://github.com/SangwooRyou/26_Java/wiki/3%EC%A3%BC-%EC%B0%A8-%EC%9E%90%EB%B0%94-%EA%B0%95%EC%9D%98)
-- [4주 차](https://github.com/SangwooRyou/26_Java/wiki/4%EC%A3%BC-%EC%B0%A8-%EC%9E%90%EB%B0%94-%EA%B0%95%EC%9D%98)
-- [5주 차](https://github.com/SangwooRyou/26_Java/wiki/5%EC%A3%BC-%EC%B0%A8-%EC%9E%90%EB%B0%94-%EC%88%98%EC%97%85)
-- [6주 차](https://github.com/SangwooRyou/26_Java/wiki/6%EC%A3%BC-%EC%B0%A8-%EC%9E%90%EB%B0%94-%EC%88%98%EC%97%85)
-- [7주 차](https://github.com/SangwooRyou/26_Java/wiki/7%EC%A3%BC-%EC%B0%A8-%EC%9E%90%EB%B0%94-%EC%88%98%EC%97%85)
+- [3주 차](https://github.com/SangwooRyou/26_Java/wiki/3%EC%A3%BC-%EC%B0%A8-%EC%9E%90%EB%B0%94-%EA%B0%95%EC%9D%98) : 연산자와 조건문
+- [4주 차](https://github.com/SangwooRyou/26_Java/wiki/4%EC%A3%BC-%EC%B0%A8-%EC%9E%90%EB%B0%94-%EA%B0%95%EC%9D%98) : 조건문과 반복문
+- [5주 차](https://github.com/SangwooRyou/26_Java/wiki/5%EC%A3%BC-%EC%B0%A8-%EC%9E%90%EB%B0%94-%EC%88%98%EC%97%85) : BookMarket 구조 생성 && 배열 
+- [6주 차](https://github.com/SangwooRyou/26_Java/wiki/6%EC%A3%BC-%EC%B0%A8-%EC%9E%90%EB%B0%94-%EC%88%98%EC%97%85) : 메소드 선언과 활용, BookMarket 업데이트
+- [7주 차](https://github.com/SangwooRyou/26_Java/wiki/7%EC%A3%BC-%EC%B0%A8-%EC%9E%90%EB%B0%94-%EC%88%98%EC%97%85) : 객체 개념
 
 # 기말 고사 범위
 - 진행 전
