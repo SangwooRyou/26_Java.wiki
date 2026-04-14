@@ -6,7 +6,7 @@
 - [4주 차](https://github.com/SangwooRyou/26_Java/wiki/4%EC%A3%BC-%EC%B0%A8-%EC%9E%90%EB%B0%94-%EA%B0%95%EC%9D%98) : 조건문과 반복문
 - [5주 차](https://github.com/SangwooRyou/26_Java/wiki/5%EC%A3%BC-%EC%B0%A8-%EC%9E%90%EB%B0%94-%EC%88%98%EC%97%85) : BookMarket 구조 생성 && 배열 
 - [6주 차](https://github.com/SangwooRyou/26_Java/wiki/6%EC%A3%BC-%EC%B0%A8-%EC%9E%90%EB%B0%94-%EC%88%98%EC%97%85) : 메소드 선언과 활용, BookMarket 업데이트
-- [7주 차](https://github.com/SangwooRyou/26_Java/wiki/7%EC%A3%BC-%EC%B0%A8-%EC%9E%90%EB%B0%94-%EC%88%98%EC%97%85) : 객체 개념
+- [7주 차](https://github.com/SangwooRyou/26_Java/wiki/7%EC%A3%BC-%EC%B0%A8-%EC%9E%90%EB%B0%94-%EC%88%98%EC%97%85) : 객체와 생성자
 
 # 기말 고사 범위
 - 진행 전
