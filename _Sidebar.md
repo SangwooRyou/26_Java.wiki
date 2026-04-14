@@ -1,0 +1,14 @@
+# 🧭 [Home](https://github.com/SangwooRyou/26_Java/wiki)
+# 중간 고사 범위
+- 1주 차 : JDK 다운로드 및 OT
+- 2주 차 : 이클립스 기본 사용법, 출력과 변수 선언
+- [3주 차](https://github.com/SangwooRyou/26_Java/wiki/3%EC%A3%BC-%EC%B0%A8-%EC%9E%90%EB%B0%94-%EA%B0%95%EC%9D%98)
+- [4주 차](https://github.com/SangwooRyou/26_Java/wiki/4%EC%A3%BC-%EC%B0%A8-%EC%9E%90%EB%B0%94-%EA%B0%95%EC%9D%98)
+- [5주 차](https://github.com/SangwooRyou/26_Java/wiki/5%EC%A3%BC-%EC%B0%A8-%EC%9E%90%EB%B0%94-%EC%88%98%EC%97%85)
+- [6주 차](https://github.com/SangwooRyou/26_Java/wiki/6%EC%A3%BC-%EC%B0%A8-%EC%9E%90%EB%B0%94-%EC%88%98%EC%97%85)
+- [7주 차](https://github.com/SangwooRyou/26_Java/wiki/7%EC%A3%BC-%EC%B0%A8-%EC%9E%90%EB%B0%94-%EC%88%98%EC%97%85)
+
+# 기말 고사 범위
+- 진행 전
+
+# [BookMarket📕](https://github.com/SangwooRyou/26_Java/wiki/%EC%98%A8%EB%9D%BC%EC%9D%B8-%EC%84%9C%EC%A0%90-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)
