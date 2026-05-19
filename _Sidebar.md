@@ -11,5 +11,5 @@
 # 기말 고사 범위
 - [9주 차](https://github.com/SangwooRyou/26_Java/wiki/9%EC%A3%BC-%EC%B0%A8-%EC%9E%90%EB%B0%94-%EC%88%98%EC%97%85) : 캡슐화와 상속
 - [10주 차](https://github.com/SangwooRyou/26_Java/wiki/10%EC%A3%BC-%EC%B0%A8) : 상속과 다형성
-- [11주 차](https://github.com/SangwooRyou/26_Java/wiki/11%EC%A3%BC-%EC%B0%A8) : 인터페이스
+- [11주 차](https://github.com/SangwooRyou/26_Java/wiki/11%EC%A3%BC-%EC%B0%A8) : 인터페이스와 패키지
 # [BookMarket📕](https://github.com/SangwooRyou/26_Java/wiki/%EC%98%A8%EB%9D%BC%EC%9D%B8-%EC%84%9C%EC%A0%90-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)
